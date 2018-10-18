@@ -2,7 +2,11 @@ Create a new slice
 
 `var newSlice []int`
 
+Used for package scope or to define the specific type of the slice.
+
 `newSlice := []int{}`
+
+used in block scope
 
 `newSlice := make([]int, 10, 10)`
 
