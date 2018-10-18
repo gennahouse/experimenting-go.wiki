@@ -1,4 +1,4 @@
-Create a new slice
+**Create a new slice**
 
 `var newSlice []int`
 
